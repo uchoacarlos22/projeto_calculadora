@@ -1,3 +1,21 @@
+# Calculadora (Frontend)
+
+Versão simples de uma calculadora em HTML/CSS/JS — projeto pequeno para portfólio.
+
+O que foi melhorado nesta versão:
+- Removido uso de `eval()` e implementada lógica de cálculo segura em `script.js`.
+- CSS e JS separados em `styles.css` e `script.js`.
+- Suporte a teclado e melhorias de acessibilidade (aria-live, foco visível).
+- Pequenas melhorias de responsividade.
+
+Como rodar:
+1. Abra `index.html` no navegador, ou
+2. Sirva a pasta com um servidor estático (ex.: `python -m http.server 8000`) e acesse `http://localhost:8000`.
+
+Sugestões para o portfólio:
+- Incluir uma breve explicação no README sobre decisões técnicas.
+- Adicionar screenshots ou um gif demonstrando a calculadora.
+- Commitar com mensagens claras e publicar no GitHub Pages.
 # Projeto Calculadora - Desenvolvimento Web Completo
 
 Este projeto foi desenvolvido como parte do curso "Desenvolvimento Web Completo 2019 - 20 cursos + 20 projetos", no módulo de JavaScript, ministrado pelo professor Jorge Sant'ana na plataforma de cursos Udemy. Neste projeto, criamos uma calculadora utilizando as tecnologias HTML5, CSS3 e JavaScript.
